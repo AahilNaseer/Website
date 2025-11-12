@@ -1,0 +1,79 @@
+body {
+    font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+    margin: 0;
+    background-color: #F6EECF;
+}
+
+header {
+    background-color: #F1AA00;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+nav {
+    background-color: #282308;
+    text-align: center;
+    padding: 10px 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.content {
+    text-align: center;
+    margin: 30px auto;
+    max-width: 800px;
+}
+
+.profile-img {
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    margin: 20px 0;
+}
+
+.skills, .education {
+    width: 80%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.skills h3, .education h3 {
+    text-align: left;
+    margin-left: 10%;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #F1AA00;
+    color: white;
+}
+
+footer {
+    background-color: #282308;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+    font-size: 14px;
+}
